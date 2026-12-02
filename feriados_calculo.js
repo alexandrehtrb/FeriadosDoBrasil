@@ -1072,7 +1072,7 @@ const estados = [
           // https://www.uberlandia.mg.gov.br/prefeitura/secretarias/administracao/calendario-de-feriados/
           diaDeCorpusChristi,
           ff(AGOSTO, 15, "Dia de Nossa Senhora da Abadia"),
-          ff(AGOSTO, 31, "Dia de São Raimundo")
+          ff(AGOSTO, 31, "Dia de São Raimundo e Aniversário da Cidade")
         ]
       },
       {
